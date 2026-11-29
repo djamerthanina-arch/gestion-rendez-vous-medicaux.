@@ -27,6 +27,9 @@ L'objectif est de faciliter le suivi des rendez-vous et de visualiser les donné
 - Utilisation des formules Excel.
 - Programmation et automatisation avec VBA.
 - Visualisation des résultats.
+- ## Aperçu du tableau de bord
+
+![Tableau de bord Excel](xslm.png)
 
 ## Fichier du projet
 
